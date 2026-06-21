@@ -1,3 +1,7 @@
+# 欢迎使用你的秒哒应用代码包
+秒哒应用链接
+    URL:https://www.miaoda.cn/projects/app-c0nph8jll8n8
+
 ## AquaNote — 水族养护科研级软件
 
 专为水族爱好者打造的本地数据管理桌面软件，支持多维度数据记录、智能分析与 3D 可视化。

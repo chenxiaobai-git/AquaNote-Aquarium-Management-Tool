@@ -1,3 +1,7 @@
+# 欢迎使用你的秒哒应用代码包
+秒哒应用链接
+    URL:https://www.miaoda.cn/projects/app-c0nph8jll8n8
+
 # AquaNote 桌面版打包说明
 
 ## 窗口配置
