@@ -83,12 +83,12 @@ jobs:
             **Linux**: `sudo dpkg -i AquaNote-Linux.deb`
 
             ### 开源
-            [GitHub](https://github.com/chenxiaobai-git/AquaNote-Aquarium-Management-Tool
+            [GitHub](https://github.com/chenxiaobai-git/AquaNote-Aquarium-Management-Tool)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Upload artifact
-        if: '!startsWith(github.ref, "refs/tags/v")'
+        if: ${{ !startsWith(github.ref, 'refs/tags/v') }}
         uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.artifact-name }}
