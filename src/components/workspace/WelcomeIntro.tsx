@@ -168,7 +168,7 @@ export default function WelcomeIntro({ onComplete }: Props) {
         {step === INTRO_STEPS.length - 1 ? (
           <div className="flex flex-col items-center gap-3">
             <a
-              href="https://github.com/chenxiaobai-git/AquaNote"
+              href="https://github.com/chenxiaobai-git/AquaNote-Aquarium-Management-Tool"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 px-5 py-2 rounded border border-border bg-card text-foreground hover:bg-muted transition-colors text-sm"

@@ -465,7 +465,7 @@ export default function HomePage() {
             设置与偏好
           </button>
           <a
-            href="https://github.com/chenxiaobai-git/AquaNote"
+            href="https://github.com/chenxiaobai-git/AquaNote-Aquarium-Management-Tool"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-1.5 text-muted-foreground hover:text-foreground text-xs transition-colors"

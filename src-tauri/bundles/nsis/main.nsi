@@ -8,7 +8,7 @@
 !define PRODUCT_NAME "AquaNote"
 !define PRODUCT_VERSION "26.6.0"
 !define PRODUCT_PUBLISHER "AquaNote Team"
-!define PRODUCT_WEB_SITE "https://github.com/chenxiaobai-git/AquaNote"
+!define PRODUCT_WEB_SITE "https://github.com/chenxiaobai-git/AquaNote-Aquarium-Management-Tool"
 
 ; MUI Settings
 !define MUI_ABORTWARNING

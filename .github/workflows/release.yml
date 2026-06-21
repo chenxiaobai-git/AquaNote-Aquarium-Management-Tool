@@ -83,7 +83,7 @@ jobs:
             **Linux**: `sudo dpkg -i AquaNote-Linux.deb`
 
             ### 开源
-            [GitHub](https://github.com/chenxiaobai-git/AquaNote)
+            [GitHub](https://github.com/chenxiaobai-git/AquaNote-Aquarium-Management-Tool
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
