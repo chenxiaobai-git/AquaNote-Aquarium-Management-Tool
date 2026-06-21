@@ -1,0 +1,88 @@
+{
+  "build": {
+    "beforeBuildCommand": "cd .. && npx vite build",
+    "beforeDevCommand": "cd .. && npx vite",
+    "devPath": "http://localhost:5173",
+    "distDir": "../dist"
+  },
+  "tauri": {
+    "allowlist": {
+      "all": false,
+      "shell": {
+        "all": false,
+        "open": true
+      },
+      "dialog": {
+        "all": true
+      },
+      "fs": {
+        "all": true
+      },
+      "window": {
+        "all": true
+      }
+    },
+    "bundle": {
+      "active": true,
+      "category": "Productivity",
+      "copyright": "",
+      "deb": {
+        "depends": []
+      },
+      "externalBin": [],
+      "icon": [
+        "icons/32x32.png",
+        "icons/128x128.png",
+        "icons/128x128@2x.png",
+        "icons/icon.icns",
+        "icons/icon.ico"
+      ],
+      "identifier": "com.aquanote.app",
+      "longDescription": "AquaNote - 专为水族爱好者打造的本地数据管理软件",
+      "macOS": {
+        "entitlements": null,
+        "exceptionDomain": "",
+        "frameworks": [],
+        "providerShortName": null,
+        "signingIdentity": null
+      },
+      "resources": [],
+      "shortDescription": "水族养护科研级软件",
+      "targets": "all",
+      "windows": {
+        "certificateThumbprint": null,
+        "digestAlgorithm": "sha256",
+        "timestampUrl": "",
+        "nsis": {
+          "installMode": "both",
+          "allowDowngrades": true,
+          "oneClick": false,
+          "displayLanguageSelector": true,
+          "installDirectory": "$LOCALAPPDATA\\AquaNote",
+          "license": "LICENSE"
+        }
+      }
+    },
+    "security": {
+      "csp": null
+    },
+    "updater": {
+      "active": false
+    },
+    "windows": [
+      {
+        "fullscreen": false,
+        "height": 768,
+        "resizable": false,
+        "title": "AquaNote - 水族养护科研级软件",
+        "width": 1366,
+        "minWidth": 1366,
+        "minHeight": 768,
+        "maximizable": false,
+        "decorations": false,
+        "transparent": false,
+        "center": true
+      }
+    ]
+  }
+}
